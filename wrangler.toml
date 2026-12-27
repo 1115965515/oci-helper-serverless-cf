@@ -1,3 +1,4 @@
+# Preserve dashboard variables such as KEY_SECRET during deployments.
 keep_vars = true
 name = "oci-helper-serverless"
 main = "dist/index.js"
